@@ -1,0 +1,28 @@
+import http from 'http';
+
+const options = {
+  hostname: 'localhost',
+  port: 3000,
+  path: '/api/generate-news',
+  method: 'POST',
+  headers: {
+    'Content-Type': 'application/json',
+  },
+};
+
+const req = http.request(options, res => {
+  let data = '';
+  res.on('data', chunk => {
+    data += chunk;
+  });
+  res.on('end', () => {
+    console.log(data);
+  });
+});
+
+req.on('error', error => {
+  console.error(error);
+});
+
+req.write(JSON.stringify({ sourceLang: 'any' }));
+req.end();

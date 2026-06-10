@@ -1,0 +1,6 @@
+{
+  "name": "CryptoSphere",
+  "description": "Comprendre, Protéger et Maîtriser le Monde des Cryptomonnaies. Actualités, analyses, tutoriels, alertes de sécurité et discussions en temps réel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
